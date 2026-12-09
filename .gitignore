@@ -1,0 +1,32 @@
+# Local secrets. Never commit .env.
+.env
+.env.*
+
+# Solana keypair JSON (a file of 64 integers, the secret key).
+# These names are specific on purpose. A blanket *.json would also ignore
+# non-secret JSON you may want in git. If RIGBY_KEYFILE points at some
+# other filename, add that filename here.
+*keypair*.json
+*keyfile*.json
+*wallet*.json
+id.json
+/keys/
+/keyfiles/
+
+# Runtime files written by rigby_exec.py at the default paths.
+#   RIGBY_STATE    rigby_state.json     lock file: that path + ".lock"
+#   RIGBY_JOURNAL  trades.jsonl
+#   RIGBY_LOG      rigby.log            (*.log covers this)
+# Relative paths use the process working directory. If you override the
+# env vars, add those paths here too.
+rigby_state.json
+rigby_state.json.lock
+trades.jsonl
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
