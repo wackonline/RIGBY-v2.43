@@ -1,0 +1,4 @@
+# Pinned to the versions installed and imported on CPython 3.12.3.
+# solders 0.29.0 provides Keypair, VersionedTransaction, and to_bytes_versioned.
+requests==2.34.2
+solders==0.29.0
